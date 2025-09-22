@@ -22,6 +22,3 @@ I’m always keen to collaborate or discuss technology—whether it’s open sou
 Feel free to reach out!
 
 ---
-
-> _Want your README to stand out even more?  
-> Share your favorite projects, personal website, LinkedIn, Twitter, or a fun fact about yourself!_
